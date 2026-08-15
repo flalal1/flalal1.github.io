@@ -6,8 +6,6 @@ tags: [loomy, skill, job-search, career]
 description: "A small Loomy Skill for turning a confusing job description into a practical preparation plan."
 ---
 
-> **A job title is only a label. The job description is where the real role begins.**
-
 # Job Requirement Decoder
 
 **Job Requirement Decoder** is my first [Loomy](https://github.com/flalal1/job-requirement-decoder) Skill. Paste in a job description, and it helps turn a dense block of hiring language into a clearer picture of what the role actually asks for — and what to prepare next.
@@ -32,7 +30,7 @@ That confusion is why I made this Skill.
 
 ## From a wall of text to a starting point
 
-![alt text](..\assets\img\job-requirement-decoder\1.png)
+![alt text](../assets/img/job-requirement-decoder/1.png)
 
 It is not meant to replace your judgment or promise a perfect match. Its job is more modest — and, I hope, more useful: help you get oriented before you start rewriting a résumé, choosing portfolio projects, or preparing for an interview.
 
