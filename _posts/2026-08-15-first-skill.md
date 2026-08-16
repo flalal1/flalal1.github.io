@@ -2,7 +2,7 @@
 title: "My First Loomy Skill: Job Requirement Decoder"
 date: 2026-08-15 21:42:00 +0800
 categories: [projects]
-tags: [loomy, skill, job-search, career]
+tags: [skill]
 description: "A small Loomy Skill for turning a confusing job description into a practical preparation plan."
 ---
 
